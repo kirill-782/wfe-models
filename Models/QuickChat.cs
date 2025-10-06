@@ -9,7 +9,7 @@ namespace IrinaBot.WfeService.Models
     public sealed class QuickChat
     {
         [Ini("QUICKCHAT", "SENDTOALL")] 
-        public bool SendToAll { get; set; }
+        public bool SendToAll { get; set; } = false;
 
         /// <summary>
         /// Список элементов быстрого чата (ключ + сообщение)

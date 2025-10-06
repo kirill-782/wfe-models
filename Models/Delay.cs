@@ -7,10 +7,10 @@ namespace IrinaBot.WfeService.Models
     /// </summary>
     public sealed class Delay
     {
-        [Ini("DELAY", "ISENABLED")] public bool Enabled { get; set; }
-        [Ini("DELAY", "GAMESTART")] public int GameStart { get; set; }
-        [Ini("DELAY", "LAN")] public int LAN { get; set; }
-        [Ini("DELAY", "BATTLE.NET")] public int BattleNet { get; set; }
-        [Ini("DELAY", "RMCCLICK")] public int RepeatRightMouseClickDelayMs { get; set; }
+        [Ini("DELAY", "ISENABLED")] public bool Enabled { get; set; } = false;
+        [Ini("DELAY", "GAMESTART")] public int GameStart { get; set; } = 6;
+        [Ini("DELAY", "LAN")] public int LAN { get; set; } = 100;
+        [Ini("DELAY", "BATTLE.NET")] public int BattleNet { get; set; } = 250;
+        [Ini("DELAY", "RMCCLICK")] public int RepeatRightMouseClickDelayMs { get; set; } = 5;
     }
 }

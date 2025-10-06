@@ -7,13 +7,13 @@ namespace IrinaBot.WfeService.Models
     /// </summary>
     public sealed class BuffUi
     {
-        [Ini("BUFFUI", "ISENABLED")] public bool Enable { get; set; }
-        [Ini("BUFFUI", "ISUPGRADEDBUFFBAR")] public bool UpgradedBuffBar { get; set; }
-        [Ini("BUFFUI", "ISDRAWBUFFDURATION")] public bool DrawBuffDuration { get; set; }
-        [Ini("BUFFUI", "ISDRAWAURADURATION")] public bool DrawAuraDuration { get; set; }
-        [Ini("BUFFUI", "SHOWINDICATOR")] public bool ShowIndicator { get; set; }
-        [Ini("BUFFUI", "ENABLEFADE")] public bool EnableFade { get; set; }
-        [Ini("BUFFUI", "REFRESHTIME")] public int RefreshTimeMs { get; set; }
-        [Ini("BUFFUI", "TEXTSIZE")] public double TextSize { get; set; }
+        [Ini("BUFFUI", "ISENABLED")] public bool Enable { get; set; } = true;
+        [Ini("BUFFUI", "ISUPGRADEDBUFFBAR")] public bool UpgradedBuffBar { get; set; } = false;
+        [Ini("BUFFUI", "ISDRAWBUFFDURATION")] public bool DrawBuffDuration { get; set; } = false;
+        [Ini("BUFFUI", "ISDRAWAURADURATION")] public bool DrawAuraDuration { get; set; } = false;
+        [Ini("BUFFUI", "SHOWINDICATOR")] public bool ShowIndicator { get; set; } = false;
+        [Ini("BUFFUI", "ENABLEFADE")] public bool EnableFade { get; set; } = true;
+        [Ini("BUFFUI", "REFRESHTIME")] public int RefreshTimeMs { get; set; } = 100;
+        [Ini("BUFFUI", "TEXTSIZE")] public double TextSize { get; set; } = 1.3;
     }
 }

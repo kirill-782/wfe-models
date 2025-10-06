@@ -7,12 +7,12 @@ namespace IrinaBot.WfeService.Models
     /// </summary>
     public sealed class CameraSteps
     {
-        [Ini("CAMERA", "CAMERAMODIFIABLE")] public bool CameraModifiable { get; set; }
-        [Ini("CAMERA", "DISTANCESTEP")] public int Distance { get; set; }
-        [Ini("CAMERA", "HEIGHTSTEP")] public int Height { get; set; }
-        [Ini("CAMERA", "YAWSTEP")] public int Rotation { get; set; }
-        [Ini("CAMERA", "PITCHSTEP")] public int Incline { get; set; }
-        [Ini("CAMERA", "FARZ")] public int FarZ { get; set; }
-        [Ini("CAMERA", "FOGZ")] public int FogZ { get; set; }
+        [Ini("CAMERA", "CAMERAMODIFIABLE")] public bool CameraModifiable { get; set; } = false;
+        [Ini("CAMERA", "DISTANCESTEP")] public int Distance { get; set; } = 50;
+        [Ini("CAMERA", "HEIGHTSTEP")] public int Height { get; set; } = 50;
+        [Ini("CAMERA", "YAWSTEP")] public int Rotation { get; set; } = 10;
+        [Ini("CAMERA", "PITCHSTEP")] public int Incline { get; set; } = 10;
+        [Ini("CAMERA", "FARZ")] public int FarZ { get; set; } = 5000;
+        [Ini("CAMERA", "FOGZ")] public int FogZ { get; set; } = 5000;
     }
 }
