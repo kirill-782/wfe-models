@@ -1,0 +1,269 @@
+INI_Section,INI_Key,CamelCase_Name,EN_Text,RU_Text
+FUNCTIONS,ENFORCEHOTKEYS,EnforceHotkeys,Enforce Hotkeys,Перекрыть Хоткеи
+FUNCTIONS,WIDESCREEN,FunctionsWidescreen,WideScreen,Широкоформат
+FUNCTIONS,MOUSELOCK,FunctionsMouseLock,Mouse Lock,Удерживание Мыши
+FUNCTIONS,SINGLEPLAYERPAUSE,SinglePlayerPause,Disable Pause,Отключить Паузу
+FUNCTIONS,BLPLIMITREMOVAL,RemoveBLPLimit,Remove BLP Limit,Убрать BLP лимит
+FUNCTIONS,AUTOCAST,AutoCast,AutoCast,АвтоКаст
+FUNCTIONS,AUTOCASTMOUSEDELAY,AutoCastMouseDelayMs,Mouse AutoCast Delay (ms):,Задержка Автокаста Мыши (мс):
+FUNCTIONS,INSTANTRMC,InstantRightMouseClick,Repeat Right Mouse Click,Повтор Правой Кнопки Мыши
+FUNCTIONS,CUSTOMATTACKTIP,DetailedAttackTip,Detailed Attack Tip,Подробная Подсказка Атаки
+FUNCTIONS,EXTENDEDATTACKTIP,ExtendedAttackTip,Extended Attack Tip,Расширенная Подсказка Атаки
+FUNCTIONS,CUSTOMDEFENSETIP,DetailedDefenseTip,Detailed Defense Tip,Подробная Подсказка Защиты
+FUNCTIONS,EXTENDEDDEFENSETIP,ExtendedDefenseTip,Extended Defense Tip,Расширенная Подсказка Защиты
+FUNCTIONS,WRITEMAGICRESIST,WriteMagicResist,Write Magic Resist,Писать Сопротивление Магии
+FUNCTIONS,REMOVEMAPSIZELIMIT,UnlockMapSize,Unlock Map Size,Убрать Лимит Веса Карт
+FUNCTIONS,LOADINGNOTIFICATION,LoadingNotification,Loading Notification,Уведомление о Загрузке
+FUNCTIONS,FASTMENU,FastMenu,Fast Menu,Быстрое Меню
+FUNCTIONS,LEGACYCONFIG,LegacyConfig,Save to WC3 Folder,Сохранить в Папку Вар 3
+GRAPHICS,ISENABLED,GraphicsEnabled,Display,Изображение
+GRAPHICS,FPSTYPE,FpsType,FPS Unlocker:,ФПС Разблокировщик:
+GRAPHICS,FPSLIMIT,FpsLimit,FPS Limit:,ФПС Лимит:
+GRAPHICS,FPSREFRESHRATE,RefreshRate,Refresh Rate:,Частота Обновления:
+GRAPHICS,ISFPSACTIVEINLOBBY,ActiveInLobby,Active in Lobby:,Активно в Лобби:
+GRAPHICS,UNLOCKFRAMEBUFFER,UnlockFrameBuffer,Unlock Frame Buffer:,Открыть Буффер Кадров:
+GRAPHICS,FPSADVANCEDINFO,FpsAdvancedInfo,FPS Advanced Info:,ФПС Доп. Информация:
+GRAPHICS,ISDIRECTX9,DirectX9,DirectX 9,DirectX 9
+GRAPHICS,ISVSYNC,VSync,VSync,VSync
+GRAPHICS,ISAUTOUPDATE,AutoUpdate,Auto Update:,Авто Обновление:
+CUSTOM_HEALTH_MANA,ISENABLED,CustomHealthManaEnabled,Custom Health/Mana Text,Пользовательский Текст Зоровья/Маны
+CUSTOM_HEALTH_MANA,ISPERCENT,ShowPercent,Percentage,Проценты
+CUSTOM_HEALTH_MANA,ISSHORT,ShortenInfo,Shorten Info,Сократить Информацию
+CUSTOM_HEALTH_MANA,ISDIGITTRUNCATE,TruncateDigits,Truncate Digits,Обрезать Цифры
+CUSTOMBARS,ISENABLED,CustomBarsEnabled,Custom Bars,Пользовательские Полосы
+CUSTOMBARS,ISEXTENDED,CustomBarsExtended,Extended,Расширенные
+HEALTHBAR,ISENABLED,HealthBarEnabled,Health Bar:,Полоса Здоровья:
+HEALTHBAR,ISCOLOURENABLED,HealthBarColourEnabled,Colour:,Цвет:
+HEALTHBAR,ISPLAYERCOLOUR,PlayerColourEnabled,Player Colour,Цвет Игрока
+HEALTHBAR,HEIGHT,HealthBarHeight,Height:,Высота:
+HEALTHBAR,YOURCOLOUR,You,Your:,Ваше:
+HEALTHBAR,ALLYCOLOUR,HealthBarAlly,Ally:,Союзное:
+HEALTHBAR,ENEMYCOLOUR,HealthBarEnemy,Enemy:,Вражеское:
+HEALTHBAR,NEUTRALAGGRESSIVECOLOUR,Aggressive,Aggressive:,Агрессивный:
+HEALTHBAR,NEUTRALPASSIVECOLOUR,Passive,Passive:,Пассивный:
+MANABAR,ISENABLED,ManaBarEnabled,Mana Bar:,Полоса Маны:
+INDICATORS,ISCOLOURENABLED,IndicatorsColourEnabled,Custom Indicator Colours,Цвета Настраиваемых Индикаторов
+INDICATORS,ATTACKCOLOUR,Attack,Attack:,Атака:
+INDICATORS,SPELLAOECOLOUR,SpellAOE,Spell AoE:,AoE Заклинания:
+INDICATORS,SIGHTRADIUSCOLOUR,SightRadius,Sight Radius:,Радиус Обзора:
+DAMAGEDRAW,ISENABLED,DamageDrawEnabled,Damage Draw,Прорисовка Урона
+DAMAGEDRAW,ISHEROONLY,HeroOnly,Hero Only:,Только Герой:
+DAMAGEDRAW,PHYSICALCOLOUR,PhysicalColour,Physical Colour:,Физический Цвет:
+DAMAGEDRAW,MAGICALCOLOUR,MagicalColour,Magical Colour:,Магический Цвет:
+DAMAGEDRAW,PHYSICALOFFSET,DamageDrawPhysicalOffset,Physical Offset:,Физический Сдвиг:
+DAMAGEDRAW,MAGICALOFFSET,DamageDrawMagicalOffset,Magical Offset:,Магический Сдвиг:
+DAMAGEDRAW,HEIGHT,DamageDrawHeight,Height:,Высота:
+DAMAGEDRAW,ANGLE,Angle,Angle:,Угол:
+DAMAGEDRAW,SPEED,Speed,Speed:,Скорость:
+DAMAGEDRAW,SIZE,Size,Size:,Размер:
+DAMAGEDRAW,DURATION,DurationSec,Duration:,Длительность:
+DAMAGEDRAW,ISALLY,DamageDrawAlly,Ally,Союзник
+DAMAGEDRAW,ISENEMY,DamageDrawEnemy,Enemy,Враг
+DAMAGEDRAW,ISMY,ShowForMy,My,Мой
+CAMERA,CAMERAMODIFIABLE,CameraModifiable,Camera Steps,Шаги Камеры
+CAMERA,DISTANCESTEP,CameraDistance,Distance:,Дальность:
+CAMERA,HEIGHTSTEP,CameraHeight,Height:,Высота:
+CAMERA,YAWSTEP,CameraRotation,Rotation:,Поворот:
+CAMERA,PITCHSTEP,CameraIncline,Incline:,Наклон:
+CAMERA,FARZ,CameraFarZ,FarZ:,ДальностьZ:
+CAMERA,FOGZ,CameraFogZ,FogZ:,ТуманZ:
+DELAY,ISENABLED,DelayEnabled,Delay (ms),Задержка (мс)
+DELAY,GAMESTART,GameStart,Game Start:,Старт Игры:
+DELAY,LAN,LAN,LAN,LAN
+DELAY,BATTLE.NET,BattleNet,Battle.Net,Battle.Net
+DELAY,RMCCLICK,RepeatRightMouseClickDelayMs,Repeat Right Mouse Click,Повтор Правой Кнопки Мыши
+INTERFACE,ISCUSTOMUIDRAW,EnableUIModification,Enable UI Modification,Включить Модификации UI
+INTERFACE,ISSLIMCURSOR,SlimCursor,Slim Cursor,Тонкий Курсор
+INTERFACE,ISBLACKBARS,BlackBars,Black Bars,Черные Полосы
+INTERFACE,ISCONSOLE,Console,Console,Консоль
+INTERFACE,ISUPPERMENUBAR,UpperMenuBar,Upper Menu Bar,Панель Верхнего Меню
+INTERFACE,ISABILITYBAR,AbilityButtons,Ability Buttons,Кнопки Способностей
+INTERFACE,ISITEMBAR,ItemButtons,Item Buttons,Кнопки Предметов
+INTERFACE,ISLEADERBOARD,Leaderboard,Leaderboard,Лидерборд
+INTERFACE,ISMINIMAP,Minimap,Minimap,Миникарта
+INTERFACE,ISPORTRAIT,Portrait,Portrait,Портрет
+INTERFACE,ISPEONBAR,PeonIcon,Peon Icon,Иконка Рабочего
+INTERFACE,ISTOOLTIP,Tooltip,Tooltip,Подсказка
+INTERFACE,ISATTACHTOOLTIP,HeroOverheadTip,Mouse Tooltip,Подсказка Мыши
+INTERFACE,ISINFOBAR,InfoBar,Info Bar,Инфо Панель
+INTERFACE,ISRESOURCEBAR,ResourceBar,Resource Bar,Панель Ресурсов
+INTERFACE,ISHEROBAR,HeroIcons,Hero Icons,Иконки Героев
+INTERFACE,ISALLYABILITYBAR,AllyAbilityButtons,Ally Ability Buttons,Союзные Способности
+INTERFACE,ISREPLAYPANEL,ReplayPanel,Replay Panel,Панель Повтора
+INTERFACE,ISMINIMAPBUTTONS,MinimapButtons,Minimap Buttons,Кнопки Миникарты
+INTERFACE,ISINVENTORYCOVER,InventoryCover,Inventory Cover,Обложка Инвентаря
+INTERFACE,ISTIMEOFDAYINDICATOR,TimeIndicator,Time Indicator,Индикатор Времени
+UPGRADEDUI,ISENABLED,UpgradedUIEnable,Upgraded Interface,Обновленный Интерфейс
+UPGRADEDUI,ISAUTOASPECTRATIO,AutoDetectAspectRatio,Auto-Detect Aspect Ratio,Авто-Определение Соотношения Сторон
+UPGRADEDUI,ASPECTRATIOID,AspectRatioId,Aspect Ratio:,Соотношение Сторон:
+BUFFUI,ISENABLED,BuffUIEnable,Buff UI,Бафф Интерфейс
+BUFFUI,ISUPGRADEDBUFFBAR,UpgradedBuffBar,Upgraded Buff Bar,Обновлённый Бафф Бар
+BUFFUI,ISDRAWBUFFDURATION,DrawBuffDuration,Draw Buff Duration,Прорисовка Длительности Баффа
+BUFFUI,ISDRAWAURADURATION,DrawAuraDuration,Draw Aura Duration,Прорисовка Длительности Ауры
+BUFFUI,SHOWINDICATOR,BuffUIShowIndicator,Show Indicator,Отображать Индикатор
+BUFFUI,ENABLEFADE,BuffUIEnableFade,Enable Fade,Включить Мерцание
+BUFFUI,REFRESHTIME,BuffUIRefreshTimeMs,Refresh Time (ms):,Время Обновления (мс):
+BUFFUI,TEXTSIZE,BuffUITextSize,Text Size:,Размер Текста:
+COOLDOWNUI,ISENABLED,CooldownUIEnable,Cooldown UI,UI Перезарядки
+COOLDOWNUI,SHOWINDICATOR,CooldownUIShowIndicator,Show Indicator,Отображать Индикатор
+COOLDOWNUI,OVERRIDEINDICATOR,OverrideIndicator,Override Indicator,Перехватить Индикатор
+COOLDOWNUI,DISPLAYMINUTES,DisplayMinutes,Display Minutes,Отображать Минуты
+COOLDOWNUI,REFRESHTIME,CooldownUIRefreshTimeMs,Refresh Time (ms):,Время Обновления (мс):
+COOLDOWNUI,TEXTSIZE,CooldownUITextSize,Text Size:,Размер Текста:
+COOLDOWNUI,TEXTCOLOUR,TextColour,Text:,Текст:
+COOLDOWNUI,SHADOWCOLOUR,CooldownUIShadow,Shadow:,Тень:
+HOTKEYS,UTILUPDATE,UpdateData,Update Data:,Обновить Данные:
+HOTKEYS,UTILWINDOWMODE,WindowBorderless,Window/Borderless:,Оконный/Без Границ:
+HOTKEYS,UTILMOUSELOCK,HotkeysMouseLock,Mouse Lock On/Off:,Удержание Мыши Вкл/Выкл:
+HOTKEYS,UTILWIDESCREEN,HotkeysWideScreen,Widescreen On/Off:,Широкоформат Вкл/Выкл:
+HOTKEYS,UTILPAUSE,Pause,Pause On/Off:,Пауза Вкл/Выкл:
+HOTKEYS,UTILUI,HideUI,UI Hide/Show:,UI Скрыть/Показать:
+HOTKEYS,UTILTOGGLEMULTIBOARD,ToggleMultiboardState,Toggle Multiboard State:,Переключить Состояние Мультиборда:
+HOTKEYS,UTILSHOWHIDEMULTIBOARD,ShowHideMultiboard,Show/Hide Multiboard:,Показать/Скрыть Мультиборд:
+HOTKEYS,UTILCLEARMESSAGES,ClearMessages,Clear Messages:,Очистить Сообщения:
+HOTKEYS,UTILCLEARCHAT,ClearChat,Clear Chat:,Очистить Чат:
+HOTKEYS,CAMERAOVERRRIDE,Override,Override:,Перехватить:
+HOTKEYS,CAMERARESTORE,Restore,Restore:,Восстановить:
+HOTKEYS,CAMERADISTANCE,HotkeysDistance,Distance:,Дальность:
+HOTKEYS,CAMERAHEIGHT,HotkeysHeight,Height:,Высота:
+HOTKEYS,CAMERATILT,HotkeysIncline,Incline:,Наклон:
+HOTKEYS,CAMERAROTATION,HotkeysRotation,Rotation:,Поворот:
+HOTKEYS,UNITSAVE,HotkeysSave,Save:,Сохранить:
+HOTKEYS,UNITSELECT,Select,Select:,Выбрать:
+HOTKEYS,UNITAUTOSELECT,AutoSelect,Autoselect On/Off:,Автовыбор Вкл/Выкл:
+HOTKEYS,UNITCLEAR,Clear,Clear Selection:,Очистить Выделение:
+HOTKEYS,UNITMOVECAMERA,MoveCamera,Move Camera:,Передвигать Камеру:
+QUICKCHAT,SENDTOALL,SendToAll,Send to All,Послать Всем
+,,Progress,Progress,Прогресс
+,,NewVersionAvailable,New version available,Доступна новая версия
+,,NoUpdatesAvailable,No updates available,Нет доступных обновлений
+,,WFEUpToDate,WFE is up to date,WFE актуальной версии
+,,LaunchWFEText,Launch WFE,Запустить WFE
+,,UpdateFinished,Update finished,Обновление завершено
+,,DownloadRequest,Start download,Начать загрузку
+,,CheckUpdates,Auto-Updater,Авто-Обновление
+,,UpdateRequest,Press Yes to start downloading,Нажмите Да для начала скачивания
+,,UpdateText,Update:,Обновить:
+,,CloseText,Close,Закрыть
+,,KeyBindsButton,Keys,Клавиши
+,,QuickMSGButton,Messages,Сообщения
+,,MSGHotkeyL,HotKey:,Хоткей:
+,,MSGMessageL,Message:,Сообщение:
+,,MSGAddL,Add:,Добавить:
+,,MSGDeleteL,Delete:,Удалить:
+,,MSGTextL,Text:,Текст:
+,,HotKeysButton,HotKeys,Хоткеи
+,,CreditsButton,Credits,Благодарности
+,,SmartCastToolTip,Smartcast On/Off,Смарткаст Вкл/Выкл
+,,WideScreenTip,Can be turned on/off while in Game.,Может быть вкл/выкл во время игры.
+,,MouseLockTip,Can be turned on/off while in Game.,Может быть вкл/выкл во время игры.
+,,ManaBarTip,Can only be turned on/off in Lobby/Menu.,Может быть вкл./выкл. только в Лобби/Меню.
+,,SmartCast,SmartCast,СмартКаст
+,,HPRegen,Health Regen,Регенерация Здоровья
+,,MPRegen,Mana Regen,Регенерация Маны
+,,Modifications,Modifications:,Модификации:
+,,OnlyInLobby,Only in Lobby:,Только в Лобби:
+,,All,All,Все
+,,GeneralAlly,Ally,Союзник
+,,GeneralEnemy,Enemy,Враг
+,,My,My,Мой
+,,Colour,Colour:,Цвет:
+,,ManaTextColourL,Mana Text Colour:,Цвет Мана Текста:
+,,Text,Text:,Текст:
+,,GeneralShadow,Shadow:,Тень:
+,,BarColours,Health Colours:,Цвета Здоровья:
+,,CustomIndicatorsText,Custom Indicators,Пользовательские Индикаторы
+,,AttackIndicatorColourText,Attack:,Атака:
+,,SpellAoEIndicatorColourText,Spell AoE:,AoE Заклинания:
+,,SightIndicatorColourLabelText,Sight Radius:,Радиус Обзора:
+,,GeneralPhysicalOffset,Physical Offset:,Физический Сдвиг:
+,,GeneralMagicalOffset,Magical Offset:,Магический Сдвиг:
+,,Abilities,Abilities,Способности
+,,Items,Items,Предметы
+,,UtilityL,Utility:,Утилиты:
+,,SelfCastKeyL,Self Cast Key:,Клавиша Каста на Себя:
+,,AutoCastKeyL,Autocast Toggle Key:,Клавиша Вкл/Выкл автокаста:
+,,SpellBookModeL,Spellbook/Learn Mode:,Режим Спелбука/Изучения:
+,,GeneralExtended,Extended,Расширенные
+,,Settings,Settings,Настройки
+,,GeneralEnable,Enable,Включить
+,,Heroes,Heroes,Герои
+,,MoveCameraToolTip,Move Camera On/Off,Движение Камеры Вкл/Выкл
+,,MoveCameraTimeout,Camera Move Timeout (ms):,Тайм-аут перемещения камеры (мс):
+,,MoveCameraControl,Camera Move Control:,Контроль Движения Камеры:
+,,NeutralUnitModeL,Neutral Unit Mode:,Режим Нейтрального Юнита:
+,,MouseAutoCastDelay,Mouse AutoCast Delay (ms):,Задержка Автокаста Мыши (мс):
+,,CameraL,Camera:,Камера:
+,,OverrideL,Override:,Перехватить:
+,,RestoreL,Restore:,Восстановить:
+,,UnitL,Unit:,Юнит:
+,,SaveL,Save:,Сохранить:
+,,SelectL,Select:,Выбрать:
+,,AutoSelectL,Autoselect On/Off:,Автовыбор Вкл/Выкл:
+,,ClearL,Clear Selection:,Очистить Выделение:
+,,MoveCameraL,Move Camera:,Передвигать Камеру:
+,,GeneralSave,Save,Сохранить
+,,Inject,Inject,Инжект
+,,HideToTrayBox,Hide to Tray,Скрыть в Трей
+,,DllName,DLL Name:,Имя DLL:
+,,AutoInjectBox,Auto-Inject,Авто-Инжект
+,,LauncherButton,Launcher,Лаунчер
+,,GameSettingsLabel,Game Settings,Настройки Игры
+,,LaunchButton,Launch,Запуск
+,,GamePathLabel,Game Path:,Путь Игры:
+,,LaunchArgumentsLabel,Launch Arguments:,Аргументы Запуска:
+,,BorderlessCheckBox,Borderless,Без Границ
+,,InjectorSettingsLabel,Injector Settings,Настройки Подгрузчика
+,,ProcessNameLabel,Process Name:,Имя Процесса:
+,,AutoInjectorText,Auto Injector,Авто Инжектор
+,,LoadAddLibrariesText,Load Additional Libraries,Загрузить Доп. Библиотек
+,,LibrariesSettingsLabel,Libraries Settings,Настройки Библиотек
+,,AdditionalLibrariesPath,Additional Libraries Path:,Путь к Дополнительным Библиотекам:
+,,ChangeButton,Change:,Изменить:
+,,DefaultText,Default,Стандартные
+,,SpellBookLabelText,Spellbook / Ability Learn,Книга Заклинаний / Изучение Способностей
+,,ShopsLabelText,Shops,Магазины
+,,NeutralUnitLabelText,Neutral Unit / Shop,Нейтральные юниты / Магазины
+,,DrawAttackOnHoverText,Draw Attack on hover:,Рисовать Атаку при наведении:
+,,DrawAttackText,Draw Attack:,Рисовать Атаку:
+,,DrawSpellAoEOnHoverText,Draw Spell AoE on hover:,Рисовать AoE Наведённого Заклинания:
+,,DrawBoundSpellText,Draw Bound Spell:,Рисовать Связанное Заклинание:
+,,DrawSightKeyLabelText,Draw Sight Radius:,Рисовать радиус обзора:
+,,InterfaceMenuText,Interface,Интерфейс
+,,AttachTooltipText,Mouse Tooltip,Подсказка Мыши
+,,ItemBarText,Item Buttons,Кнопки Предметов
+,,AbilityBarText,Ability Buttons,Кнопки Способностей
+,,IsAllyAbilityBarCB,Ally Ability Buttons,Союзные Способности
+,,IsReplayPanelCB,Replay Panel,Панель Повтора
+,,TimeOfDayIndicatorText,Time Indicator,Индикатор Времени
+,,InventoryCoverText,Inventory Cover,Обложка Инвентаря
+,,HeroBarText,Hero Icons,Иконки Героев
+,,PeonBarText,Peon Icon,Иконка Рабочего
+,,PortraitText,Portrait,Портрет
+,,SimpleConsoleText,Console,Консоль
+,,ResourceBarText,Resource Bar,Панель Ресурсов
+,,UpperMenuBarText,Upper Menu Bar,Панель Верхнего Меню
+,,MiniMapText,Minimap,Миникарта
+,,MiniMapButtonsText,Minimap Buttons,Кнопки Миникарты
+,,InfoBarText,Info Bar,Инфо Панель
+,,TooltipText,Tooltip,Подсказка
+,,IsUpgradedBuffBarText,Upgraded Buff Bar,Обновлённый Бафф Бар
+,,IsBuffDrawDurationText,Draw Buff Duration,Прорисовка Длительности Баффа
+,,DrawAuraDurationText,Draw Aura Duration,Прорисовка Длительности Ауры
+,,GeneralEnableFade,Enable Fade,Включить Мерцание
+,,TEXT_BLOCK,TEXT,TEXT
+,,Profile,Profile:,Профиль:
+,,Language,Language:,Язык:
+,,LeaderboardText,Leaderboard,Лидерборд
+,,MultiboardText,Multiboard,Мультиборд
+,,MultiboardDisplaceText,Multiboard Displace,Смещение Мультиборд
+,,Action,Action:,Действия:
+,,GameStartDelay,Game Start:,Старт Игры:
+,,CamSteps,Camera Steps,Шаги Камеры
+,,Pitch,Incline:,Наклон:
+,,Yaw,Rotation:,Поворот:
+,,GeneralFarZ,FarZ:,ДальностьZ:
+,,GeneralFogZ,FogZ:,ТуманZ:
+,,DelaySettings,Delay (ms),Задержка (мс)
+,,RefreshGraphicsSettingsB,Refresh Graphics Settings,Обновить Настройки Графики
+,,AutoUpdateL,Auto Update:,Авто Обновление:
