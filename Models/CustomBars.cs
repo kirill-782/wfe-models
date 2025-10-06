@@ -7,8 +7,8 @@ namespace IrinaBot.WfeService.Models
     /// </summary>
     public sealed class CustomBars
     {
-        [Ini("CUSTOMBARS", "ISENABLED")] public bool Enabled { get; set; }
-        [Ini("CUSTOMBARS", "ISEXTENDED")] public bool Extended { get; set; }
+        [Ini("CUSTOMBARS", "ISENABLED")] public bool Enabled { get; set; } = false;
+        [Ini("CUSTOMBARS", "ISEXTENDED")] public bool Extended { get; set; } = false;
 
         public HealthBar HealthBar { get; set; } = new();
         public ManaBar ManaBar { get; set; } = new();
@@ -16,9 +16,9 @@ namespace IrinaBot.WfeService.Models
 
     public sealed class HealthBar
     {
-        [Ini("HEALTHBAR", "ISENABLED")] public bool Enabled { get; set; }
-        [Ini("HEALTHBAR", "ISPLAYERCOLOUR")] public bool PlayerColourEnabled { get; set; }
-        [Ini("HEALTHBAR", "HEIGHT")] public double Height { get; set; }
+        [Ini("HEALTHBAR", "ISENABLED")] public bool Enabled { get; set; } = false;
+        [Ini("HEALTHBAR", "ISPLAYERCOLOUR")] public bool PlayerColourEnabled { get; set; } = false;
+        [Ini("HEALTHBAR", "HEIGHT")] public double Height { get; set; } = 0.004;
 
         public HealthBarColors HealthBarColors { get; set; } = new();
     }
@@ -26,7 +26,7 @@ namespace IrinaBot.WfeService.Models
 
     public sealed class HealthBarColors
     {
-        [Ini("HEALTHBAR", "ISCOLOURENABLED")] public bool ColourEnabled { get; set; }
+        [Ini("HEALTHBAR", "ISCOLOURENABLED")] public bool ColourEnabled { get; set; } = false;
 
         // Цвета здоровья (берутся из HEALTHBAR.*COLOUR)
         [Ini("HEALTHBAR", "YOURCOLOUR")] public string You { get; set; } = "0xFF00FF00";
@@ -38,9 +38,9 @@ namespace IrinaBot.WfeService.Models
 
     public sealed class ManaBar
     {
-        [Ini("MANABAR", "ISENABLED")] public bool Enabled { get; set; }
-        [Ini("MANABAR", "ISHEROONLY")] public bool HeroOnly { get; set; }
-        [Ini("MANABAR", "HEIGHT")] public double Height { get; set; }
+        [Ini("MANABAR", "ISENABLED")] public bool Enabled { get; set; } = false;
+        [Ini("MANABAR", "ISHEROONLY")] public bool HeroOnly { get; set; } = false;
+        [Ini("MANABAR", "HEIGHT")] public double Height { get; set; } = 0.004;
         [Ini("MANABAR", "ISCOLOURENABLED")] public string ColourEnabledRaw { get; set; } = ""; // пусто в INI — проверьте сериализацию
         [Ini("MANABAR", "COLOUR")] public string Colour { get; set; } = "0xFF0000FF";
     }
